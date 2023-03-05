@@ -1,0 +1,6 @@
+- Raycasting tutoriel de permadi : [lien](https://permadi.com/1996/05/ray-casting-tutorial-table-of-contents/)
+- Raycasting concept : [lien](https://lodev.org/cgtutor/raycasting.html)
+- Wolfenstein : [lien](https://www.pinterest.it/pin/461407924312569128/)
+- Configuration de VS2019 pour SFML en C++ : [lien](https://www.sfml-dev.org/tutorials/2.5/start-vc.php)
+- Structure du projet (gameState) : [lien](https://www.binpress.com/creating-city-building-game-with-sfml-state-manager/)
+- Algorithme pour le déplacement des ennemis : [lien](https://fr.wikipedia.org/wiki/Algorithme_A*)
